@@ -1,0 +1,37 @@
+What is Python ?
+
+Where is it used ?
+
+Python Installation 
+
+VS Code Installation
+
+Python extensions in VS code : Python , Pylance , Code Runner , Material Icon Theme
+
+Interactive mode vs script mode.
+
+Python file Extension :.py , .ipynb ,colab
+
+print()
+
+Comments
+
+Basic Syntax and intendation 
+
+Variables
+
+Variable naming rules 
+
+Dynamic Typing 
+
+Basic data types : int float str bool
+
+type()
+
+Type conversion 
+
+input()
+
+Build simple calculator and
+
+complete the given assignments 
